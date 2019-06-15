@@ -1,0 +1,1 @@
+Tests for the analysis tools are being written in Pester - the de facto standard for testing powershell modules.
